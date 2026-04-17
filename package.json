@@ -1,0 +1,35 @@
+{
+  "name": "workspace",
+  "version": "0.5.4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --host",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "biome check --write . && oxlint .",
+    "lint:check": "biome check . && oxlint .",
+    "format": "biome format --write ."
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.0.0",
+    "@nuxtjs/i18n": "^10.2.3",
+    "@pinia/nuxt": "^0.11.3",
+    "nuxt": "^4.0.0",
+    "vue": "latest"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@parcel/watcher",
+      "esbuild",
+      "oxc-parser"
+    ]
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.14",
+    "oxlint": "^1.46.0",
+    "tailwindcss": "^4.1.18"
+  }
+}
